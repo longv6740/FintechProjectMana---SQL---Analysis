@@ -64,7 +64,7 @@ CREATE TABLE raw.employees (
     city                        TEXT,
     employee_country_latitude   TEXT,
     employee_country_longitude  TEXT,
-    hourly_rate                 TEXT   -- EUR per hour
+    hourly_rate_eur             TEXT
 );
 
 DROP TABLE IF EXISTS raw.tasks;
